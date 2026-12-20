@@ -1,0 +1,17 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " R ",
+    "RIR",
+    " R "
+  ],
+  "key": {
+    "R": { "item": "sleeveofholding:reinforced_leather" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": {
+    "item": "sleeveofholding:expedition_backpack",
+    "count": 1
+  }
+}

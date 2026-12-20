@@ -1,0 +1,55 @@
+{
+  "format_version": 1,
+  "rules": [
+    {
+      "item": "minecraft:anvil",
+      "volume_l": 2.0
+    },
+    {
+      "item": "minecraft:chipped_anvil",
+      "volume_l": 2.0
+    },
+    {
+      "item": "minecraft:damaged_anvil",
+      "volume_l": 2.0
+    },
+    {
+      "tag": "forge:ingots",
+      "volume_l": 0.25,
+      "priority": 100
+    },
+    {
+      "tag": "forge:raw_materials",
+      "volume_l": 0.25,
+      "priority": 90
+    },
+    {
+      "tag": "forge:gems",
+      "volume_l": 0.25,
+      "priority": 80
+    },
+    {
+      "tag": "forge:nuggets",
+      "volume_l": 0.01,
+      "priority": 70
+    },
+    {
+      "tag": "forge:dusts/redstone",
+      "volume_l": 0.01,
+      "priority": 60
+    },
+    {
+      "tag": "forge:seeds",
+      "volume_l": 0.01,
+      "priority": 50
+    },
+    {
+      "item": "minecraft:apple",
+      "volume_l": 0.01
+    },
+    {
+      "item": "minecraft:beef",
+      "volume_l": 0.01
+    }
+  ]
+}

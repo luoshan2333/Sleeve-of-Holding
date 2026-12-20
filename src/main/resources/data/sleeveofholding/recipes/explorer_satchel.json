@@ -1,0 +1,17 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " R ",
+    "RSR",
+    " R "
+  ],
+  "key": {
+    "R": { "item": "sleeveofholding:reinforced_leather" },
+    "S": { "item": "minecraft:string" }
+  },
+  "result": {
+    "item": "sleeveofholding:explorer_satchel",
+    "count": 1
+  }
+}
